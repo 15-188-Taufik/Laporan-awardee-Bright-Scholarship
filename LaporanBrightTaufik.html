@@ -6,7 +6,6 @@
     <title>Laporan Tahun 2025 & Resolusi Target 2026 - Taufik Hidayat NST</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <!-- Menggunakan font Plus Jakarta Sans yang memberi kesan modern dan profesional -->
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     
@@ -478,11 +477,97 @@
             line-height: 1.6;
         }
 
+        /* Roadmap Specific Styles */
+        .roadmap-container {
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            width: 100%;
+        }
+
+        .year-section {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .year-label {
+            font-size: 28px;
+            font-weight: 800;
+            color: var(--accent-cyan);
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .year-label::after {
+            content: '';
+            flex-grow: 1;
+            height: 1px;
+            background: var(--card-border);
+        }
+
+        .timeline-grid {
+            display: grid;
+            grid-template-columns: repeat(6, 1fr);
+            gap: 15px;
+        }
+
+        .timeline-item {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 16px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            transition: transform 0.3s ease;
+        }
+
+        .timeline-item:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent-cyan);
+        }
+
+        .month-tag {
+            font-size: 14px;
+            font-weight: 700;
+            color: var(--accent-blue);
+            text-transform: uppercase;
+        }
+
+        .event-desc {
+            font-size: 15px;
+            color: var(--text-main);
+            line-height: 1.4;
+            font-weight: 500;
+        }
+
+        .event-desc span {
+            color: var(--text-muted);
+            font-size: 13px;
+            display: block;
+            margin-top: 4px;
+            font-weight: 400;
+        }
+
+        .highlight-item {
+            border-left: 4px solid var(--accent-cyan);
+        }
+
+        .final-blessing {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--text-main);
+            font-style: italic;
+        }
+
     </style>
 </head>
 <body>
 
-<!-- Slide 1: Title_Slide -->
 <div class="slide-container" id="slide1">
     <div class="bg-shape shape-1"></div>
     <div class="bg-shape shape-2"></div>
@@ -497,7 +582,6 @@
     </div>
 </div>
 
-<!-- Slide 2: Capaian Akademik -->
 <div class="slide-container" id="slide2">
     <div class="bg-shape shape-1"></div>
     <div class="slide-header">
@@ -523,14 +607,12 @@
                 </ul>
             </div>
             <div class="image-wrapper">
-                <!-- Tempat meletakkan screenshot grafik transkrip Anda -->
                 <img src="ipk.png" alt="Grafik Tren Peningkatan IPK Akademik" title="gambar grafik IPK ">
             </div>
         </div>
     </div>
 </div>
 
-<!-- Slide 3: Kontribusi YBM Brilian -->
 <div class="slide-container" id="slide3">
     <div class="bg-shape shape-2"></div>
     <div class="slide-header">
@@ -558,7 +640,6 @@
     </div>
 </div>
 
-<!-- Slide 4: Progres PKL & Persiapan Tugas Akhir -->
 <div class="slide-container" id="slide4">
     <div class="bg-shape shape-1"></div>
     <div class="slide-header">
@@ -592,7 +673,6 @@
     </div>
 </div>
 
-<!-- Slide 5: Strategi Lulus Tepat Waktu -->
 <div class="slide-container" id="slide5">
     <div class="bg-shape shape-2"></div>
     <div class="slide-header">
@@ -625,7 +705,66 @@
     </div>
 </div>
 
-<!-- Slide 6: Target Arah Karier Awal -->
+<div class="slide-container" id="slide-roadmap">
+    <div class="bg-shape shape-1"></div>
+    <div class="slide-header">
+        <h2 class="slide-title">Roadmap Taufik 2026 - 2027</h2>
+        <p class="slide-subtitle">Timeline Strategis Menuju Kelulusan & Masa Depan</p>
+    </div>
+    <div class="content-area">
+        <div class="roadmap-container">
+            <div class="year-section">
+                <div class="year-label"><i class="fa-solid fa-rocket"></i> 2026</div>
+                <div class="timeline-grid">
+                    <div class="timeline-item">
+                        <div class="month-tag">Januari</div>
+                        <div class="event-desc">Kuliah Kerja Nyata (KKN)</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="month-tag">Februari</div>
+                        <div class="event-desc">Fokus Kuliah <span>Persiapan Dokumen & Portofolio PKL</span></div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="month-tag">Maret - Juni</div>
+                        <div class="event-desc">Apply PKL & Semester 6 <span>Target IPK 3.8 & Lebaran Keluarga</span></div>
+                    </div>
+                    <div class="timeline-item highlight-item">
+                        <div class="month-tag">Juli - Agustus</div>
+                        <div class="event-desc">Kerja Praktik (KP) / Magang</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="month-tag">Sep - Nov</div>
+                        <div class="event-desc">Proposal & MK Pilihan <span>Mengambil 2-3 Mata Kuliah Pilihan</span></div>
+                    </div>
+                    <div class="timeline-item highlight-item">
+                        <div class="month-tag">Desember</div>
+                        <div class="event-desc">Seminar Proposal (Sempro)</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="year-section">
+                <div class="year-label"><i class="fa-solid fa-graduation-cap"></i> 2027</div>
+                <div class="timeline-grid" style="grid-template-columns: repeat(3, 1fr);">
+                    <div class="timeline-item highlight-item">
+                        <div class="month-tag">Jan - Feb</div>
+                        <div class="event-desc">Sidang Akhir (Skripsi)</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="month-tag">Februari</div>
+                        <div class="event-desc">Yudisium</div>
+                    </div>
+                    <div class="timeline-item highlight-item" style="border-color: #facc15;">
+                        <div class="month-tag">April</div>
+                        <div class="event-desc" style="font-size: 18px; font-weight: 800; color: #facc15;">WISUDA!</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="final-blessing">Aamiin Allahumma Aamiin!</div>
+    </div>
+</div>
+
 <div class="slide-container" id="slide6">
     <div class="bg-shape shape-1"></div>
     <div class="slide-header">
